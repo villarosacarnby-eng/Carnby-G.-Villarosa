@@ -41,5 +41,5 @@ New Era University
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-profile-link)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:villarosacarnby@gmail.com)
 
-- **LinkedIn:** [LinkedIn profile link](www.linkedin.com/in/carnby-villarosa-a65b16430)
+- **LinkedIn:** www.linkedin.com/in/carnby-villarosa-a65b16430
 - **Email:** villarosacarnby@gmail.com
